@@ -1,0 +1,88 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cheese Nachos - Digital CookBook</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <h1>❤️ Digital CookBook</h1>
+        <nav class="category-grid">
+            <a href="home.html" class="category">Home</a>
+            <a href="breakfast.html" class="category">Breakfast</a>
+            <a href="lunch.html" class="category">Lunch</a>
+            <a href="snacks.html" class="category">Snacks</a>
+        </nav>
+    </header>
+
+    <!-- Main Recipe Section -->
+    <main>
+        <div class="recipe-container">
+            <h2>Cheese Nachos</h2>
+
+            <div class="recipe-layout">
+                <!-- Left Column: Text -->
+                <div class="recipe-text">
+                    <section class="ingredients">
+                        <h3>Ingredients</h3>
+                        <ul>
+                            <li>200g tortilla chips</li>
+                            <li>1 cup shredded cheddar cheese</li>
+                            <li>1/2 cup mozzarella cheese</li>
+                            <li>1/4 cup jalapeño slices</li>
+                            <li>1/2 cup salsa</li>
+                            <li>1/4 cup sour cream</li>
+                            <li>Optional toppings: guacamole, olives, spring onions</li>
+                        </ul>
+                    </section>
+
+                    <section class="instructions">
+                        <h3>Step-by-Step Instructions</h3>
+                        <ol>
+                            <li>Preheat oven to 180°C (350°F).</li>
+                            <li>Spread tortilla chips evenly on a baking tray.</li>
+                            <li>Sprinkle cheddar and mozzarella cheese over the chips.</li>
+                            <li>Add jalapeños and any other toppings you like.</li>
+                            <li>Bake for 8–10 minutes until cheese is melted and bubbly.</li>
+                            <li>Serve hot with salsa, sour cream, and guacamole.</li>
+                        </ol>
+                    </section>
+                </div>
+
+                <!-- Right Column: Image -->
+                <div class="recipe-image">
+                    <img src="Nacho.jpg" alt="Cheese Nachos" />
+                </div>
+            </div>
+
+            <!-- Checklist -->
+            <section class="checklist">
+                <h3>Checklist</h3>
+                <label><input type="checkbox" /> Preheat oven</label><br />
+                <label><input type="checkbox" /> Spread tortilla chips</label><br />
+                <label><input type="checkbox" /> Add cheese & toppings</label><br />
+                <label><input type="checkbox" /> Bake until melted</label><br />
+                <label><input type="checkbox" /> Serve with dips</label>
+            </section>
+
+            <!-- Favorites Button -->
+            <button class="favorites-btn" onclick="addToFavorites()">Add to Favorites</button>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Digital CookBook.</p>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        function addToFavorites() {
+            alert("Recipe added to favorites!");
+        }
+    </script>
+</body>
+</html>

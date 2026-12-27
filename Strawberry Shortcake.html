@@ -1,0 +1,94 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Strawberry Shortcake - Digital CookBook</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <h1>❤️ Digital CookBook</h1>
+        <nav class="category-grid">
+            <a href="home.html" class="category">Home</a>
+            <a href="breakfast.html" class="category">Breakfast</a>
+            <a href="lunch.html" class="category">Lunch</a>
+            <a href="snacks.html" class="category">Snacks</a>
+        </nav>
+    </header>
+
+    <!-- Main Recipe Section -->
+    <main>
+        <div class="recipe-container">
+            <h2>Strawberry Shortcake</h2>
+
+            <div class="recipe-layout">
+                <!-- Left Column: Text -->
+                <div class="recipe-text">
+                    <section class="ingredients">
+                        <h3>Ingredients</h3>
+                        <ul>
+                            <li>2 cups all-purpose flour</li>
+                            <li>1/4 cup sugar</li>
+                            <li>1 tbsp baking powder</li>
+                            <li>1/2 tsp salt</li>
+                            <li>1/2 cup cold butter, cubed</li>
+                            <li>2/3 cup milk</li>
+                            <li>2 cups fresh strawberries, sliced</li>
+                            <li>1/4 cup sugar (for strawberries)</li>
+                            <li>1 cup whipped cream</li>
+                        </ul>
+                    </section>
+
+                    <section class="instructions">
+                        <h3>Step-by-Step Instructions</h3>
+                        <ol>
+                            <li>Preheat oven to 200°C (400°F).</li>
+                            <li>Mix flour, sugar, baking powder, and salt in a bowl.</li>
+                            <li>Cut in butter until mixture resembles coarse crumbs.</li>
+                            <li>Stir in milk to form dough; roll and cut into rounds.</li>
+                            <li>Bake shortcakes for 12–15 minutes until golden.</li>
+                            <li>Meanwhile, toss strawberries with sugar and let sit.</li>
+                            <li>Split shortcakes, layer with strawberries and whipped cream.</li>
+                            <li>Top with more strawberries and serve immediately.</li>
+                        </ol>
+                    </section>
+                </div>
+
+                <!-- Right Column: Image -->
+                <div class="recipe-image">
+                    <img src="Shortcake.jpg" alt="Strawberry Shortcake" />
+                </div>
+            </div>
+
+            <!-- Checklist -->
+            <section class="checklist">
+                <h3>Checklist</h3>
+                <label><input type="checkbox" /> Preheat oven</label><br />
+                <label><input type="checkbox" /> Mix dry ingredients</label><br />
+                <label><input type="checkbox" /> Cut in butter</label><br />
+                <label><input type="checkbox" /> Add milk & form dough</label><br />
+                <label><input type="checkbox" /> Bake shortcakes</label><br />
+                <label><input type="checkbox" /> Prepare strawberries</label><br />
+                <label><input type="checkbox" /> Assemble with cream</label>
+            </section>
+
+            <!-- Favorites Button -->
+            <button class="favorites-btn" onclick="addToFavorites()">Add to Favorites</button>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Digital CookBook.</p>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        function addToFavorites() {
+            alert("Recipe added to favorites!");
+        }
+    </script>
+</body>
+</html>

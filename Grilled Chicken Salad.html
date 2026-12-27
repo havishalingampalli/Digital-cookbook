@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Grilled Chicken Salad - Digital CookBook</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <h1>❤️ Digital CookBook</h1>
+        <nav class="category-grid">
+            <a href="home.html" class="category">Home</a>
+            <a href="breakfast.html" class="category">Breakfast</a>
+            <a href="lunch.html" class="category">Lunch</a>
+            <a href="snacks.html" class="category">Snacks</a>
+        </nav>
+    </header>
+
+    <!-- Main Recipe Section -->
+    <main>
+        <div class="recipe-container">
+            <h2>Grilled Chicken Salad</h2>
+
+            <div class="recipe-layout">
+                <!-- Left Column: Text -->
+                <div class="recipe-text">
+                    <section class="ingredients">
+                        <h3>Ingredients</h3>
+                        <ul>
+                            <li>2 boneless chicken breasts</li>
+                            <li>1 tbsp olive oil</li>
+                            <li>Salt and pepper to taste</li>
+                            <li>Mixed salad greens</li>
+                            <li>Cherry tomatoes</li>
+                            <li>Cucumber slices</li>
+                            <li>Red onion (optional)</li>
+                            <li>Your favorite salad dressing</li>
+                        </ul>
+                    </section>
+
+                    <section class="instructions">
+                        <h3>Step-by-Step Instructions</h3>
+                        <ol>
+                            <li>Season chicken breasts with olive oil, salt, and pepper.</li>
+                            <li>Grill chicken over medium heat until fully cooked (about 6–7 minutes per side).</li>
+                            <li>Slice grilled chicken into strips.</li>
+                            <li>Arrange salad greens, tomatoes, cucumber, and onion in a bowl.</li>
+                            <li>Top with grilled chicken slices.</li>
+                            <li>Drizzle with your favorite dressing and serve.</li>
+                        </ol>
+                    </section>
+                </div>
+
+                <!-- Right Column: Image -->
+                <div class="recipe-image">
+                    <img src="Chicken.jpg" alt="Grilled Chicken Salad" />
+                </div>
+            </div>
+
+            <!-- Checklist -->
+            <section class="checklist">
+                <h3>Cooking Checklist</h3>
+                <label><input type="checkbox" /> Season chicken</label><br />
+                <label><input type="checkbox" /> Grill chicken</label><br />
+                <label><input type="checkbox" /> Slice chicken</label><br />
+                <label><input type="checkbox" /> Prepare salad base</label><br />
+                <label><input type="checkbox" /> Assemble and serve</label>
+            </section>
+
+            <!-- Timer -->
+            <section class="timer">
+                <h3>Cooking Timer</h3>
+                <p>Set a timer for 15 minutes:</p>
+                <button onclick="startTimer()">Start Timer</button>
+                <p id="timer-display"></p>
+            </section>
+
+            <!-- Favorites Button -->
+            <button class="favorites-btn" onclick="addToFavorites()">Add to Favorites</button>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Digital CookBook.</p>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        function startTimer() {
+            let time = 900;
+            const display = document.getElementById("timer-display");
+            const interval = setInterval(() => {
+                let minutes = Math.floor(time / 60);
+                let seconds = time % 60;
+                display.textContent = minutes + ":" + (seconds < 10 ? "0" : "") + seconds;
+                time--;
+                if (time < 0) {
+                    clearInterval(interval);
+                    display.textContent = "Time's up!";
+                }
+            }, 1000);
+        }
+
+        function addToFavorites() {
+            alert("Recipe added to favorites!");
+        }
+    </script>
+</body>
+</html>

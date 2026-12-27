@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Classic Club Sandwich - Digital CookBook</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <h1>❤️ Digital CookBook</h1>
+        <nav class="category-grid">
+            <a href="home.html" class="category">Home</a>
+            <a href="breakfast.html" class="category">Breakfast</a>
+            <a href="lunch.html" class="category">Lunch</a>
+            <a href="snacks.html" class="category">Snacks</a>
+        </nav>
+    </header>
+
+    <!-- Main Recipe Section -->
+    <main>
+        <div class="recipe-container">
+            <h2>Classic Club Sandwich</h2>
+
+            <div class="recipe-layout">
+                <!-- Left Column: Text -->
+                <div class="recipe-text">
+                    <section class="ingredients">
+                        <h3>Ingredients</h3>
+                        <ul>
+                            <li>3 slices of bread, toasted</li>
+                            <li>2 slices cooked turkey or chicken</li>
+                            <li>2 slices crispy bacon</li>
+                            <li>1 slice cheddar cheese</li>
+                            <li>Lettuce leaves</li>
+                            <li>Tomato slices</li>
+                            <li>Mayonnaise</li>
+                            <li>Salt and pepper to taste</li>
+                        </ul>
+                    </section>
+
+                    <section class="instructions">
+                        <h3>Step-by-Step Instructions</h3>
+                        <ol>
+                            <li>Toast the bread slices until golden.</li>
+                            <li>Spread mayonnaise on each slice.</li>
+                            <li>Layer lettuce, tomato, turkey/chicken, bacon, and cheese between the bread slices.</li>
+                            <li>Stack the sandwich with the third slice of bread in the middle.</li>
+                            <li>Secure with toothpicks and cut into halves or quarters.</li>
+                            <li>Serve with chips or salad on the side.</li>
+                        </ol>
+                    </section>
+                </div>
+
+                <!-- Right Column: Image -->
+                <div class="recipe-image">
+                    <img src="Sandwich.jpg" alt="Classic Club Sandwich" />
+                </div>
+            </div>
+
+            <!-- Checklist -->
+            <section class="checklist">
+                <h3>Checklist</h3>
+                <label><input type="checkbox" /> Toast bread</label><br />
+                <label><input type="checkbox" /> Spread mayonnaise</label><br />
+                <label><input type="checkbox" /> Layer fillings</label><br />
+                <label><input type="checkbox" /> Stack sandwich</label><br />
+                <label><input type="checkbox" /> Cut & serve</label>
+            </section>
+
+            <!-- Favorites Button -->
+            <button class="favorites-btn" onclick="addToFavorites()">Add to Favorites</button>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Digital CookBook.</p>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        function addToFavorites() {
+            alert("Recipe added to favorites!");
+        }
+    </script>
+</body>
+</html>

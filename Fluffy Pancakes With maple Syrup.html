@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fluffy Pancakes - Digital CookBook</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .recipe-container {
+      max-width: 800px;
+      margin: 20px auto;
+      padding: 20px;
+      background: #fff8f0;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    .recipe-container img {
+      width: 100%;
+      border-radius: 10px;
+      margin-bottom: 20px;
+    }
+    .ingredients, .instructions {
+      margin: 20px 0;
+    }
+    .ingredients ul, .instructions ol {
+      margin-left: 20px;
+    }
+    .favorites-btn {
+      background: #ff7043;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+    .favorites-btn:hover {
+      background: #e64a19;
+    }
+    .checklist input {
+      margin-right: 10px;
+    }
+    .timer {
+      margin: 20px 0;
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+    <header>
+        <h1>❤️ Digital CookBook</h1>
+        <h2>Breakfast</h2> <!-- or "Recipe" if you prefer -->
+        <nav class="category-grid">
+            <a href="home.html" class="category">Home</a>
+            <a href="breakfast.html" class="category">Breakfast</a>
+            <a href="lunch.html" class="category">Lunch</a>
+            <a href="snacks.html" class="category">Snacks</a>
+        </nav>
+    </header>
+
+  <!-- Recipe Content -->
+  <main>
+      <div class="recipe-container">
+          <h2>Fluffy Pancakes with Maple Syrup</h2>
+
+          <div class="recipe-layout">
+              <!-- Left side: Ingredients + Instructions -->
+              <div class="recipe-text">
+                  <!-- Ingredients -->
+                  <section class="ingredients">
+                      <h3>Ingredients</h3>
+                      <ul>
+                          <li>1 cup all-purpose flour</li>
+                          <li>2 tbsp sugar</li>
+                          <li>2 tsp baking powder</li>
+                          <li>1/2 tsp salt</li>
+                          <li>1 cup milk</li>
+                          <li>1 egg</li>
+                          <li>2 tbsp melted butter</li>
+                          <li>Maple syrup (for serving)</li>
+                      </ul>
+                  </section>
+
+                  <!-- Instructions -->
+                  <section class="instructions">
+                      <h3>Step-by-Step Instructions</h3>
+                      <ol>
+                          <li>Whisk together flour, sugar, baking powder, and salt.</li>
+                          <li>Mix milk, egg, and melted butter in another bowl.</li>
+                          <li>Combine wet and dry ingredients until just mixed.</li>
+                          <li>Heat a non-stick pan, pour 1/4 cup batter.</li>
+                          <li>Cook until bubbles form, flip, and cook until golden brown.</li>
+                          <li>Serve warm with maple syrup.</li>
+                      </ol>
+                  </section>
+              </div>
+
+              <!-- Right side: Image -->
+              <div class="recipe-image">
+                  <img src="Pancake.jpg" alt="Fluffy Pancakes with Syrup">
+              </div>
+          </div>
+
+          <!-- Checklist -->
+          <section class="checklist">
+              <h3>Cooking Checklist</h3>
+              <label><input type="checkbox"> Mix dry ingredients</label><br>
+              <label><input type="checkbox"> Mix wet ingredients</label><br>
+              <label><input type="checkbox"> Combine and stir</label><br>
+              <label><input type="checkbox"> Cook pancakes</label><br>
+              <label><input type="checkbox"> Serve with syrup</label>
+          </section>
+
+          <!-- Timer -->
+          <section class="timer">
+              <h3>Cooking Timer</h3>
+              <p>Set a timer for 5 minutes:</p>
+              <button onclick="startTimer()">Start Timer</button>
+              <p id="timer-display"></p>
+          </section>
+
+          <!-- Favorites Button -->
+          <button class="favorites-btn" onclick="addToFavorites()">Add to Favorites</button>
+      </div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Digital CookBook.</p>
+  </footer>
+
+  <!-- JavaScript -->
+  <script>
+    function startTimer() {
+      let time = 300; // 5 minutes
+      const display = document.getElementById("timer-display");
+      const interval = setInterval(() => {
+        let minutes = Math.floor(time / 60);
+        let seconds = time % 60;
+        display.textContent = minutes + ":" + (seconds < 10 ? "0" : "") + seconds;
+        time--;
+        if (time < 0) {
+          clearInterval(interval);
+          display.textContent = "Time's up!";
+        }
+      }, 1000);
+    }
+    function addToFavorites() {
+      alert("Recipe added to favorites!");
+    }
+  </script>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+  

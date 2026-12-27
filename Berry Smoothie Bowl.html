@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Berry Smoothie Bowl - Digital CookBook</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>❤️ Digital CookBook</h1>
+        <nav class="category-grid">
+            <a href="home.html" class="category">Home</a>
+            <a href="breakfast.html" class="category">Breakfast</a>
+            <a href="lunch.html" class="category">Lunch</a>
+            <a href="snacks.html" class="category">Snacks</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="recipe-container">
+            <h2>Berry Smoothie Bowl</h2>
+
+            <div class="recipe-layout">
+                <!-- Left side: Ingredients + Instructions -->
+                <div class="recipe-text">
+                    <section class="ingredients">
+                        <h3>Ingredients</h3>
+                        <ul>
+                            <li>1 cup frozen mixed berries</li>
+                            <li>1 banana</li>
+                            <li>1/2 cup Greek yogurt</li>
+                            <li>1/2 cup milk</li>
+                            <li>Toppings: granola, fresh fruit, chia seeds</li>
+                        </ul>
+                    </section>
+
+                    <section class="instructions">
+                        <h3>Step-by-Step Instructions</h3>
+                        <ol>
+                            <li>Blend berries, banana, yogurt, and milk until smooth.</li>
+                            <li>Pour into a bowl.</li>
+                            <li>Add granola, fresh fruit, and chia seeds on top.</li>
+                            <li>Serve immediately.</li>
+                        </ol>
+                    </section>
+                </div>
+
+                <!-- Right side: Image -->
+                <div class="recipe-image">
+                    <img src="Berry.jpg" alt="Berry Smoothie Bowl">
+                </div>
+            </div>
+
+            <section class="checklist">
+                <h3>Checklist</h3>
+                <label><input type="checkbox"> Blend ingredients</label><br>
+                <label><input type="checkbox"> Pour into bowl</label><br>
+                <label><input type="checkbox"> Add toppings</label><br>
+                <label><input type="checkbox"> Serve</label>
+            </section>
+
+            <button class="favorites-btn" onclick="addToFavorites()">Add to Favorites</button>
+        </div>
+    </main>
+    <footer>
+        <p>&copy; 2025 Digital CookBook.</p>
+    </footer>
+
+    <script>
+        function addToFavorites() {
+            alert("Recipe added to favorites!");
+        }
+    </script>
+</body>
+</html>
